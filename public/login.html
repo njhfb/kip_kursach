@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Подарок — вход</title>
+    <link rel="stylesheet" href="/css/style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <h1 class="logo">Подарок</h1>
+    </header>
+
+    <main class="auth-main">
+      <section class="card auth-card">
+        <div class="auth-tabs" role="tablist">
+          <button type="button" class="auth-tab auth-tab--active" data-tab="login">Вход</button>
+          <button type="button" class="auth-tab" data-tab="register">Регистрация</button>
+        </div>
+
+        <form id="loginForm" class="auth-panel" data-panel="login">
+          <label for="loginEmail">Email</label>
+          <input type="email" id="loginEmail" autocomplete="username" required />
+
+          <label for="loginPassword">Пароль</label>
+          <input type="password" id="loginPassword" autocomplete="current-password" required />
+
+          <button type="submit" class="btn btn--primary">Войти</button>
+        </form>
+
+        <form id="registerForm" class="auth-panel" data-panel="register" hidden>
+          <label for="regName">Имя</label>
+          <input type="text" id="regName" required />
+
+          <label for="regEmail">Email</label>
+          <input type="email" id="regEmail" autocomplete="username" required />
+
+          <label for="regPassword">Пароль</label>
+          <input type="password" id="regPassword" autocomplete="new-password" required />
+
+          <button type="submit" class="btn btn--primary">Зарегистрироваться</button>
+        </form>
+        <p></p>
+        <button type="button" class="btn btn--ghost" id="guestBtn">
+          Войти как гость
+        </button>
+
+      </section>
+    </main>
+
+    <div class="toast" id="toast" role="status"></div>
+
+    <script src="/js/storage.js"></script>
+    <script src="/js/api.js"></script>
+    <script src="/js/login.js"></script>
+  </body>
+</html>

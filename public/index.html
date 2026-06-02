@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Подарок — создать открытку</title>
+    <link rel="stylesheet" href="/css/style.css" />
+  </head>
+  <body data-page="editor">
+    <header class="header">
+      <h1 class="logo">Подарок</h1>
+      <nav>
+        <a href="/">Редактор</a>
+        <a href="/gallery.html">Галерея</a>
+      </nav>
+      <div class="auth-bar" id="authBar"></div>
+    </header>
+
+    <main>
+      <div class="layout">
+        <section class="card">
+          <h2>Предпросмотр</h2>
+          <div class="preview">
+            <div class="preview__cover" id="previewCover">Обложка не выбрана</div>
+            <div class="preview__body">
+              <div class="preview__title" id="previewTitle">Заголовок</div>
+              <div id="previewBody">Текст поздравления…</div>
+            </div>
+          </div>
+        </section>
+
+        <aside class="card">
+          <h2>Редактор</h2>
+
+          <label for="title">Заголовок</label>
+          <input type="text" id="title" placeholder="С Днём рождения!" />
+
+          <label for="bodyText">Текст внутри открытки</label>
+          <textarea id="bodyText" placeholder="Напишите поздравление…"></textarea>
+
+          <div class="form-row">
+            <input type="checkbox" id="isPublic" />
+            <label for="isPublic" class="checkbox-label">Публичная</label>
+          </div>
+
+          <label>Обложка</label>
+          <div class="image-picker" id="imagePicker"></div>
+
+          <form id="uploadForm">
+            <input type="file" id="fileInput" accept="image/*" />
+            <button type="submit" class="btn">Загрузить</button>
+          </form>
+
+          <div class="btn-group">
+            <button type="button" class="btn btn--primary" id="saveBtn">Сохранить</button>
+            <button type="button" class="btn" id="newBtn">Новая</button>
+            <button type="button" class="btn btn--danger" id="deleteBtn" hidden>
+              Удалить
+            </button>
+          </div>
+        </aside>
+      </div>
+
+      <section class="card section">
+        <h2>Мои открытки</h2>
+        <div class="gallery-grid" id="myPostcardsList"></div>
+      </section>
+    </main>
+
+    <div class="toast" id="toast" role="status"></div>
+
+    <script src="/js/storage.js"></script>
+    <script src="/js/api.js"></script>
+    <script src="/js/app.js"></script>
+  </body>
+</html>

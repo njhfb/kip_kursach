@@ -1,0 +1,13 @@
+.env
+uploads/*
+!uploads/.gitkeep
+logs/*
+!logs/.gitkeep
+.DS_Store
+.vscode/
+.venv/
+venv/
+__pycache__/
+*.pyc
+node_modules/
+package-lock.json
